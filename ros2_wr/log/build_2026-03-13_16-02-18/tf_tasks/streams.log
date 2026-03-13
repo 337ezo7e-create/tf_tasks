@@ -1,0 +1,29 @@
+[0.305s] Invoking command in '/home/celty/entry-ros-task/ros2_ws/build/tf_tasks': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/celty/entry-ros-task/ros2_ws/install/robot_arm:/opt/ros/humble /usr/bin/cmake --build /home/celty/entry-ros-task/ros2_ws/build/tf_tasks -- -j8 -l8
+[0.348s] [35m[1mConsolidate compiler generated dependencies of target pose_publisher[0m
+[0.348s] [35m[1mConsolidate compiler generated dependencies of target tf_publisher[0m
+[0.367s] [ 75%] [32mBuilding CXX object CMakeFiles/pose_publisher.dir/src/pose_publisher.cpp.o[0m
+[0.367s] [ 75%] Built target tf_publisher
+[4.552s] [100%] [32m[1mLinking CXX executable pose_publisher[0m
+[4.751s] [100%] Built target pose_publisher
+[4.762s] Invoked command in '/home/celty/entry-ros-task/ros2_ws/build/tf_tasks' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/celty/entry-ros-task/ros2_ws/install/robot_arm:/opt/ros/humble /usr/bin/cmake --build /home/celty/entry-ros-task/ros2_ws/build/tf_tasks -- -j8 -l8
+[4.772s] Invoking command in '/home/celty/entry-ros-task/ros2_ws/build/tf_tasks': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/celty/entry-ros-task/ros2_ws/install/robot_arm:/opt/ros/humble /usr/bin/cmake --install /home/celty/entry-ros-task/ros2_ws/build/tf_tasks
+[4.778s] -- Install configuration: ""
+[4.778s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/lib/tf_tasks/tf_publisher
+[4.779s] -- Installing: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/lib/tf_tasks/pose_publisher
+[4.780s] -- Set runtime path of "/home/celty/entry-ros-task/ros2_ws/install/tf_tasks/lib/tf_tasks/pose_publisher" to ""
+[4.780s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/ament_index/resource_index/package_run_dependencies/tf_tasks
+[4.780s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/ament_index/resource_index/parent_prefix_path/tf_tasks
+[4.780s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/environment/ament_prefix_path.sh
+[4.780s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/environment/ament_prefix_path.dsv
+[4.780s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/environment/path.sh
+[4.781s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/environment/path.dsv
+[4.781s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/local_setup.bash
+[4.781s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/local_setup.sh
+[4.781s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/local_setup.zsh
+[4.781s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/local_setup.dsv
+[4.781s] -- Installing: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/package.dsv
+[4.781s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/ament_index/resource_index/packages/tf_tasks
+[4.781s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/cmake/tf_tasksConfig.cmake
+[4.781s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/cmake/tf_tasksConfig-version.cmake
+[4.781s] -- Up-to-date: /home/celty/entry-ros-task/ros2_ws/install/tf_tasks/share/tf_tasks/package.xml
+[4.783s] Invoked command in '/home/celty/entry-ros-task/ros2_ws/build/tf_tasks' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/celty/entry-ros-task/ros2_ws/install/robot_arm:/opt/ros/humble /usr/bin/cmake --install /home/celty/entry-ros-task/ros2_ws/build/tf_tasks

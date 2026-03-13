@@ -1,0 +1,3 @@
+[35m[1mConsolidate compiler generated dependencies of target pose_publisher[0m
+[ 50%] Built target tf_publisher
+[ 75%] [32mBuilding CXX object CMakeFiles/pose_publisher.dir/src/pose_publisher.cpp.o[0m

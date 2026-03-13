@@ -1,0 +1,2 @@
+Invoking command in '/home/celty/entry-ros-task/ros2_ws/build/tf_tasks': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/celty/entry-ros-task/ros2_ws/install/robot_arm:/opt/ros/humble /usr/bin/cmake --build /home/celty/entry-ros-task/ros2_ws/build/tf_tasks -- -j8 -l8
+Invoked command in '/home/celty/entry-ros-task/ros2_ws/build/tf_tasks' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/celty/entry-ros-task/ros2_ws/install/robot_arm:/opt/ros/humble /usr/bin/cmake --build /home/celty/entry-ros-task/ros2_ws/build/tf_tasks -- -j8 -l8
